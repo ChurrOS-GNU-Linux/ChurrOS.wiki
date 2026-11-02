@@ -4,7 +4,7 @@
 
 Las imágenes oficiales de ChurrOS 1.4 se publican en `download.churroslinux.org`. Descarga desde el sitio oficial para evitar copias incompletas o alteradas y elige la edición que ya probaste o que mejor se ajusta a tu equipo.
 
-## Elegir la imagen XD
+## Elegir la imagen 
 
 La edición Niri ofrece Wayland, mosaicos desplazables y Noctalia. La edición XFCE ofrece escritorio clásico sobre X11. Ambas imágenes son para x86_64 y usan el mismo instalador gráfico. Si dudas, consulta [Elegir entre Niri y XFCE](Elegir-entre-Niri-y-XFCE) y prueba las dos sesiones Live.
 
