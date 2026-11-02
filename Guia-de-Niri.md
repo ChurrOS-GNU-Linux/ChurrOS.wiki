@@ -2,7 +2,7 @@
 
 # Guía de Niri
 
-Niri organiza ventanas en una tira horizontal desplazable y espacios de trabajo verticales. En lugar de superponer todo, mantiene cada ventana como una columna y permite concentrarse en una parte del recorrido.
+Niri es el compositor Wayland de la edición predeterminada. Organiza ventanas en una tira horizontal desplazable y espacios de trabajo verticales. En lugar de superponer todo, mantiene cada ventana como una columna y permite concentrarse en una parte del recorrido.
 
 ## Modelo de trabajo
 
