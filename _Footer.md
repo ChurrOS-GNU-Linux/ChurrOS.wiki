@@ -1,0 +1,1 @@
+**ChurrOS 1.4 · documentación estable** — [Sitio oficial](https://www.churroslinux.org/) · [Descargas](https://www.churroslinux.org/download.html) · [Código](https://github.com/ChurrOS-GNU-Linux/ChurrOS) · [Comunidad](https://discord.gg/4nAJbbzvd)
