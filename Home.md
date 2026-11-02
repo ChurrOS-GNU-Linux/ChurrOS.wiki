@@ -1,6 +1,6 @@
 <!-- churros-wiki: {"chapter":"Conocer ChurrOS","level":"Inicial","minutes":5,"next":["Qué es ChurrOS","Descargar ChurrOS"]} -->
 
-# Wiki oficial de ChurrOS XD
+# Wiki oficial de ChurrOS
 
 ![Logo de ChurrOS](https://www.churroslinux.org/img/logo.churros.png)
 
